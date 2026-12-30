@@ -1,0 +1,11 @@
+.one{
+    background-color: #c9a227;
+}
+.one a{
+    color: black;
+    margin-right: 50px;
+    text-decoration: none;
+}
+.one a.active{
+    background-color: #8b6b3e;
+}
